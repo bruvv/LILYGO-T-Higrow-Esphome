@@ -51,7 +51,7 @@ jobs:
             check_name: "Test Building LILYGO-T-Higrow-ESP32.yaml (beta)"
     steps:
       - uses: actions/checkout@v7
-      - uses: esphome/build-action@v8.1.0
+      - uses: esphome/build-action@v8.2.0
         with:
           yaml-file: ${{ matrix.file }}
           version: ${{ matrix.esphome-version }}
